@@ -1,3 +1,15 @@
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/d77b7640-9f8e-4672-8ec5-c5aa73cc6e17" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/dd2f98f8-9399-4448-8a21-a3c891fb2409" width="100%" />
+    </td>
+  </tr>
+</table>
+
+
 # Filtro de Tambor Rotativo Automatizado
 
 ## 1. Sobre o projeto
